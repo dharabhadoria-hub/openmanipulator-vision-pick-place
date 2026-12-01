@@ -1,0 +1,5 @@
+# ROS 2 Humble (rclpy, moveit_msgs, control_msgs, trajectory_msgs) is installed via apt, not pip
+tf-transformations
+numpy
+opencv-contrib-python
+pyrealsense2
